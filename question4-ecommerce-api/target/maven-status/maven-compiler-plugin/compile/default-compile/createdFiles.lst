@@ -1,0 +1,3 @@
+com\assignment\model\ecommerce\Product.class
+com\assignment\controller\ecommerce\ProductController.class
+com\assignment\ecommerce\ECommerceApplication.class

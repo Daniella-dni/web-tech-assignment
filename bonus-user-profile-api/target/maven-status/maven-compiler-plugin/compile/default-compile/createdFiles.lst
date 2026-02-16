@@ -1,0 +1,4 @@
+com\assignment\controller\user\UserProfileController.class
+com\assignment\model\user\ApiResponse.class
+com\assignment\user\UserProfileApplication.class
+com\assignment\model\user\UserProfile.class
